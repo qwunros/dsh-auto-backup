@@ -1,0 +1,53 @@
+{
+  "name": "@local/dsh-data-backup",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Back up and restore DeepSeek Harness user data (sessions, settings, credentials) as zip archives, with scheduled automatic backups.",
+  "license": "MIT",
+  "author": "qwunros",
+  "homepage": "https://github.com/qwunros/dsh-auto-backup#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/qwunros/dsh-auto-backup.git"
+  },
+  "bugs": {
+    "url": "https://github.com/qwunros/dsh-auto-backup/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "backup",
+    "restore",
+    "zip"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib/*.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "README.zh.md"
+  ],
+  "scripts": {
+    "test": "node test/backup.test.mjs && node test/host.test.mjs"
+  },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-sidebar", "@deepseek-ai/dsh-client-ui-settings"]
+    }
+  }
+}

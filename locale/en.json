@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Data backup",
+    "description": "Packs DSH user data (sessions, settings, credentials, plugin configuration; never workspace files) into zip backups and restores from them. Adds a Back up button at the bottom left, plus Restore and Automatic backup (interval, retention limit, save location) in Settings. A toast at the top of the page confirms each automatic backup.",
+    "detail": "docs/DETAIL.md"
+  }
+}

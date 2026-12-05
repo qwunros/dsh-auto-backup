@@ -1,0 +1,6 @@
+# Keep every text file LF in the repository and in checkouts.
+* text=auto eol=lf
+
+*.zip binary
+*.png binary
+*.jpg binary

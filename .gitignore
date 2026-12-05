@@ -1,0 +1,15 @@
+# Installed dependencies and build output
+node_modules/
+dist/
+
+# Backup archives and the default backup directory: data, never source
+*.zip
+backups/
+
+# Local editor and OS leftovers
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+*.tmp
